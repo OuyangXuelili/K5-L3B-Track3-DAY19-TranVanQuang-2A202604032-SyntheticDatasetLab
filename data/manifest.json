@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "backend": "llama.cpp b12939 CPU",
+  "first": 100,
+  "tasks": 24,
+  "trials": 4,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "top_k": 40,
+  "max_new_tokens": 1,
+  "grammar": "root ::= [ABCX]",
+  "counts": {
+    "generated": 96,
+    "passed": 27,
+    "failed": 69,
+    "kept": 14,
+    "duplicate_pass_removed": 13,
+    "task_all_pass": 1,
+    "task_mixed": 13,
+    "task_all_fail": 10,
+    "failure_reasons": {
+      "cold_storage_missing": 11,
+      "not_cheapest": 17,
+      "overweight": 41
+    }
+  }
+}
